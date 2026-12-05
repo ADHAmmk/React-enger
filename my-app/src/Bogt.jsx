@@ -1,4 +1,4 @@
-import  "./fod.css";
+import "./Fod.css";
 
 function Bog() {
     return (
