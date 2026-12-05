@@ -5,7 +5,7 @@ import photo from "./assets/WhatsApp Image 2026-11-25 at 9.48.00 PM.jpeg";
 function Hallo(){
     return(
         <>
-        <section className="bg-[linear-gradient(135deg,#0f172a_0%,#1e3a5f_100%)] py-[35px]"> 
+        <section className="bg-[linear-gradient(135deg,#0f172a_0%,#1e3a5f_100%)] py-[35px] pt-[60px]"> 
             
             <div className=" flex  items-center gap-[44px] items-center max-w-[1060px] justify-content ml-20 p-10 px-[24px]">
                 <div>
