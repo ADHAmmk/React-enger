@@ -15,7 +15,8 @@ function Hallo(){
 
          <div className="item-center" >
             <span className="bg-[#2563eb40] text-[#93c5fd] px-[12px] py-[8px] rounded-full  text-[13.12px] font-bold  border-[1px]  border-[#60a5fa66]">ISEF Participant & Young Innovator</span>
-         <h1 className=" font-bold text-white  text-blue-950 text-[2.3rem]  tracking-[0.5px] mb-[8px] mt-[14px]" >ADHAM MOHAMED IBRAHIM</h1>
+         <h1 className=" font-bold text-white  text-blue-950 text-[2.3rem]  tracking-[0.5px] mb-[8px] mt-[14px]" >Eng. Adham Mohamed Ibrahim</h1>
+         <p className="text-[#94a3b8] text-[15.2px]  ">Professional Web Developer & Designer</p>
          <p className="text-[#94a3b8] text-[15.2px] mb-[14px] ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio eligendi omnis quam laborum delectus aut molestias consequatur magni, voluptatibus quaerat dolorum sed ullam nam veritatis tenetur unde eaque illo enim?</p>
         <div className="flex gap-5 justify-center mt-5 item-center">
             <button className="bg-white text-black rounded-[999px] item-center border-[1.5px] border-black m-0  hover:shadow-zinc-950/20 shadow-xl h-[45px] w-[110px]  hover:bg-black shadow-taupe-900/50 hover:text-white    font-bold duration-300 hover:translate-y-[-5px]   "><a className="" href="https://github.com/ADHAmmk"><i class="fa-brands fa-github"></i> github</a></button>
